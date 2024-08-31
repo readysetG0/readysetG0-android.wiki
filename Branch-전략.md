@@ -1,4 +1,4 @@
-# Git-flow 단순화
+# 🌊 Git-flow 단순화
 
 ## Branch 목록
 - `main` : 운영 branch
